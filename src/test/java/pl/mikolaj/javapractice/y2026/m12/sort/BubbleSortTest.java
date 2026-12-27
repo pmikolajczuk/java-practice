@@ -3,8 +3,7 @@ package pl.mikolaj.javapractice.y2026.m12.sort;
 import org.junit.jupiter.api.Test;
 import pl.mikolaj.javapractice.sort.SortTestUtils;
 
-import static org.junit.jupiter.api.Assertions.assertArrayEquals;
-import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.*;
 
 class BubbleSortTest {
 
@@ -12,7 +11,7 @@ class BubbleSortTest {
 
     @Test
     void sortTest() {
-        SortTestUtils.sortTest(bubbleSort::sort);
+        assertTrue(SortTestUtils.sortTest(bubbleSort::sort));
     }
 
 
