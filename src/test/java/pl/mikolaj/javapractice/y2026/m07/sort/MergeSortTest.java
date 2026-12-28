@@ -9,6 +9,6 @@ class MergeSortTest {
 
     @Test
     void sort() {
-        assertTrue(SortTestUtils.sortTest(new MergeSort()::sort));
+        assertTrue(SortTestUtils.sortTestSilent(new MergeSort()::sort));
     }
 }

@@ -5,7 +5,7 @@ import java.util.function.Consumer;
 import java.util.stream.Collectors;
 
 public class SortTestUtils {
-    private static final int SIZE = 1_000;
+    private static final int SIZE = 1_000_000;
     private static final int BOUND = 1_000;
 
     public static boolean sortTest(Consumer<int[]> sort) {
